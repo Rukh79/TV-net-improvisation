@@ -1,0 +1,134 @@
+2025-10-28 01:22:19 - INFO - ================================================================================
+2025-10-28 01:22:19 - INFO - Run ID: 20251028_012219
+2025-10-28 01:22:19 - INFO - Setting: long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0
+2025-10-28 01:22:19 - INFO - Log file: ./checkpoints/logs\long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0_20251028_012219.log
+2025-10-28 01:22:19 - INFO - ================================================================================
+2025-10-28 01:22:19 - INFO - 
+================================================================================
+2025-10-28 01:22:19 - INFO - Starting training: long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0
+2025-10-28 01:22:19 - INFO - ================================================================================
+2025-10-28 01:22:19 - INFO - Train samples: 8449
+2025-10-28 01:22:19 - INFO - Validation samples: 2785
+2025-10-28 01:22:19 - INFO - Test samples: 2785
+2025-10-28 01:22:19 - INFO - Checkpoint path: ./checkpoints/long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0
+2025-10-28 01:22:19 - INFO - ================================================================================
+
+2025-10-28 01:24:04 - INFO - 	iters: 100, epoch: 1 | loss: 0.2477801
+2025-10-28 01:24:04 - INFO - 	speed: 1.0408s/iter; left time: 2644.6412s
+2025-10-28 01:25:12 - INFO - 	iters: 200, epoch: 1 | loss: 0.2038281
+2025-10-28 01:25:12 - INFO - 	speed: 0.6880s/iter; left time: 1679.4590s
+2025-10-28 01:25:59 - INFO - Epoch: 1 cost time: 218.55s
+2025-10-28 01:27:43 - INFO - Epoch: 1 | Train Loss: 0.2798296 | Val Loss: 0.1121996 | LR: 0.0001000
+2025-10-28 01:27:43 - INFO - 		 Train Loss: 0.2798296 | Vali Loss: 0.1121996 | Test Loss: 0.9438938
+2025-10-28 01:27:43 - INFO - 
+Checkpoint saved at epoch 1
+2025-10-28 01:27:43 - INFO - Checkpoint path: ./checkpoints/long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0\checkpoint.pth
+2025-10-28 01:29:22 - INFO - 	iters: 100, epoch: 2 | loss: 0.1543091
+2025-10-28 01:29:22 - INFO - 	speed: 2.4931s/iter; left time: 5676.7837s
+2025-10-28 01:30:29 - INFO - 	iters: 200, epoch: 2 | loss: 0.1875356
+2025-10-28 01:30:29 - INFO - 	speed: 0.6727s/iter; left time: 1464.5597s
+2025-10-28 01:31:14 - INFO - Epoch: 2 cost time: 210.81s
+2025-10-28 01:32:54 - INFO - Epoch: 2 | Train Loss: 0.2057509 | Val Loss: 0.1103242 | LR: 0.0001000
+2025-10-28 01:32:54 - INFO - 		 Train Loss: 0.2057509 | Vali Loss: 0.1103242 | Test Loss: 0.3354378
+2025-10-28 01:32:54 - INFO - 
+Checkpoint saved at epoch 2
+2025-10-28 01:32:54 - INFO - Checkpoint path: ./checkpoints/long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0\checkpoint.pth
+2025-10-28 01:34:32 - INFO - 	iters: 100, epoch: 3 | loss: 0.1593060
+2025-10-28 01:34:32 - INFO - 	speed: 2.4352s/iter; left time: 4902.0769s
+2025-10-28 01:35:53 - INFO - 	iters: 200, epoch: 3 | loss: 0.2017299
+2025-10-28 01:35:53 - INFO - 	speed: 0.8044s/iter; left time: 1538.7985s
+2025-10-28 01:36:48 - INFO - Epoch: 3 cost time: 233.83s
+2025-10-28 01:38:43 - INFO - Epoch: 3 | Train Loss: 0.1935318 | Val Loss: 0.1038165 | LR: 0.0000500
+2025-10-28 01:38:43 - INFO - 		 Train Loss: 0.1935318 | Vali Loss: 0.1038165 | Test Loss: 0.2793124
+2025-10-28 01:38:43 - INFO - 
+Checkpoint saved at epoch 3
+2025-10-28 01:38:43 - INFO - Checkpoint path: ./checkpoints/long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0\checkpoint.pth
+2025-10-28 01:40:43 - INFO - 	iters: 100, epoch: 4 | loss: 0.1475710
+2025-10-28 01:40:43 - INFO - 	speed: 2.9033s/iter; left time: 5077.8300s
+2025-10-28 01:42:06 - INFO - 	iters: 200, epoch: 4 | loss: 0.2528979
+2025-10-28 01:42:06 - INFO - 	speed: 0.8313s/iter; left time: 1370.7822s
+2025-10-28 01:43:02 - INFO - Epoch: 4 cost time: 258.64s
+2025-10-28 01:44:59 - INFO - Epoch: 4 | Train Loss: 0.1879400 | Val Loss: 0.1032145 | LR: 0.0000250
+2025-10-28 01:44:59 - INFO - 		 Train Loss: 0.1879400 | Vali Loss: 0.1032145 | Test Loss: 0.1663137
+2025-10-28 01:44:59 - INFO - 
+Checkpoint saved at epoch 4
+2025-10-28 01:44:59 - INFO - Checkpoint path: ./checkpoints/long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0\checkpoint.pth
+2025-10-28 01:46:57 - INFO - 	iters: 100, epoch: 5 | loss: 0.1842416
+2025-10-28 01:46:57 - INFO - 	speed: 2.9056s/iter; left time: 4314.8757s
+2025-10-28 01:48:20 - INFO - 	iters: 200, epoch: 5 | loss: 0.1573090
+2025-10-28 01:48:20 - INFO - 	speed: 0.8349s/iter; left time: 1156.3864s
+2025-10-28 01:49:16 - INFO - Epoch: 5 cost time: 256.59s
+2025-10-28 01:51:15 - INFO - Epoch: 5 | Train Loss: 0.1856698 | Val Loss: 0.1027617 | LR: 0.0000125
+2025-10-28 01:51:15 - INFO - 		 Train Loss: 0.1856698 | Vali Loss: 0.1027617 | Test Loss: 0.1490592
+2025-10-28 01:51:15 - INFO - 
+Checkpoint saved at epoch 5
+2025-10-28 01:51:15 - INFO - Checkpoint path: ./checkpoints/long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0\checkpoint.pth
+2025-10-28 01:53:13 - INFO - 	iters: 100, epoch: 6 | loss: 0.1676749
+2025-10-28 01:53:13 - INFO - 	speed: 2.9239s/iter; left time: 3570.1041s
+2025-10-28 01:54:37 - INFO - 	iters: 200, epoch: 6 | loss: 0.1840946
+2025-10-28 01:54:37 - INFO - 	speed: 0.8448s/iter; left time: 946.9993s
+2025-10-28 01:55:30 - INFO - Epoch: 6 cost time: 255.27s
+2025-10-28 01:57:53 - INFO - Epoch: 6 | Train Loss: 0.1837237 | Val Loss: 0.1041656 | LR: 0.0000063
+2025-10-28 01:57:53 - INFO - 		 Train Loss: 0.1837237 | Vali Loss: 0.1041656 | Test Loss: 0.1419317
+2025-10-28 02:00:05 - INFO - 	iters: 100, epoch: 7 | loss: 0.1651901
+2025-10-28 02:00:05 - INFO - 	speed: 3.2772s/iter; left time: 3136.3075s
+2025-10-28 02:01:25 - INFO - 	iters: 200, epoch: 7 | loss: 0.1562769
+2025-10-28 02:01:25 - INFO - 	speed: 0.8024s/iter; left time: 687.6729s
+2025-10-28 02:02:18 - INFO - Epoch: 7 cost time: 265.19s
+2025-10-28 02:04:59 - INFO - Epoch: 7 | Train Loss: 0.1835139 | Val Loss: 0.1028847 | LR: 0.0000031
+2025-10-28 02:04:59 - INFO - 		 Train Loss: 0.1835139 | Vali Loss: 0.1028847 | Test Loss: 0.1491647
+2025-10-28 02:07:25 - INFO - 	iters: 100, epoch: 8 | loss: 0.1627637
+2025-10-28 02:07:25 - INFO - 	speed: 3.5965s/iter; left time: 2492.3768s
+2025-10-28 02:08:46 - INFO - 	iters: 200, epoch: 8 | loss: 0.1668089
+2025-10-28 02:08:46 - INFO - 	speed: 0.8112s/iter; left time: 481.0649s
+2025-10-28 02:09:40 - INFO - Epoch: 8 cost time: 280.95s
+2025-10-28 02:12:31 - INFO - Epoch: 8 | Train Loss: 0.1827956 | Val Loss: 0.1029675 | LR: 0.0000016
+2025-10-28 02:12:31 - INFO - 		 Train Loss: 0.1827956 | Vali Loss: 0.1029675 | Test Loss: 0.1726855
+2025-10-28 02:12:31 - INFO - 
+Early stopping triggered at epoch 8
+2025-10-28 02:12:31 - INFO - Best validation loss: 0.1027617
+2025-10-28 02:12:31 - INFO - 
+================================================================================
+2025-10-28 02:12:31 - INFO - Run completed: 20251028_012219
+2025-10-28 02:12:31 - INFO - Total epochs: 8
+2025-10-28 02:12:31 - INFO - Final train loss: 0.1827956
+2025-10-28 02:12:31 - INFO - Final val loss: 0.1029675
+2025-10-28 02:12:31 - INFO - Best val loss: 0.1027617 at epoch 5
+2025-10-28 02:12:31 - INFO - ================================================================================
+
+2025-10-28 02:12:32 - INFO - 
+Training plot saved to: ./checkpoints/plots\long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0_20251028_012219_training.png
+2025-10-28 02:12:32 - INFO - 
+================================================================================
+2025-10-28 02:12:32 - INFO - Starting testing...
+2025-10-28 02:12:32 - INFO - ================================================================================
+2025-10-28 02:14:30 - INFO - Test shape: (264, 32, 96, 7), (264, 32, 96, 1)
+2025-10-28 02:14:30 - INFO - Reshaped test shape: (8448, 96, 7), (8448, 96, 1)
+2025-10-28 02:14:30 - INFO - 
+Test Metrics:
+2025-10-28 02:14:30 - INFO -   MSE: 0.17330536246299744
+2025-10-28 02:14:30 - INFO -   MAE: 0.3161330819129944
+2025-10-28 02:14:30 - INFO -   RMSE: 0.41629961133003235
+2025-10-28 02:14:30 - INFO -   MAPE: 1.5450314283370972
+2025-10-28 02:14:30 - INFO -   MSPE: 59.379127502441406
+2025-10-28 02:14:30 - INFO -   DTW: Not calculated
+2025-10-28 02:14:30 - INFO - 
+================================================================================
+2025-10-28 02:14:30 - INFO - Test Results:
+2025-10-28 02:14:30 - INFO -   MSE: 0.1733054
+2025-10-28 02:14:30 - INFO -   MAE: 0.3161331
+2025-10-28 02:14:30 - INFO -   RMSE: 0.4162996
+2025-10-28 02:14:30 - INFO -   MAPE: 1.5450314
+2025-10-28 02:14:30 - INFO -   MSPE: 59.3791275
+2025-10-28 02:14:30 - INFO - ================================================================================
+
+2025-10-28 02:14:30 - INFO - Results saved to: ./results/long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0/
+2025-10-28 02:14:30 - INFO - 
+================================================================================
+2025-10-28 02:14:30 - INFO - Run completed: 20251028_012219
+2025-10-28 02:14:30 - INFO - Total epochs: 8
+2025-10-28 02:14:30 - INFO - Final train loss: 0.1827956
+2025-10-28 02:14:30 - INFO - Final val loss: 0.1029675
+2025-10-28 02:14:30 - INFO - Best val loss: 0.1027617 at epoch 5
+2025-10-28 02:14:30 - INFO - ================================================================================
+

@@ -1,0 +1,12 @@
+{
+  "run_id": "20251028_012219",
+  "setting_name": "long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0",
+  "checkpoint_path": "./checkpoints/long_term_forecast_quick_run_TVNet_ETTh1_ftS_sl96_ll48_pl96_dm64_nh8_el2_dl1_df128_expand2_dc4_fc1_ebtimeF_dtTrue_test_0\\checkpoint.pth",
+  "epoch": 5,
+  "metrics": {
+    "train_loss": 0.18566976837588078,
+    "val_loss": 0.10276167094707489,
+    "test_loss": 0.14905917644500732
+  },
+  "timestamp": "2025-10-28 01:51:15"
+}
